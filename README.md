@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="webroot/banner.jpg" alt="STRATIX" width="100%">
+  <img src="banner.jpg" alt="STRATIX" width="100%">
 </p>
 
 <h1 align="center">STRATIX</h1>
